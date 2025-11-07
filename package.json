@@ -1,0 +1,27 @@
+{
+  "name": "raja-mantri-chor-sipahi",
+  "version": "0.1.0",
+  "description": "Raja Mantri Chor Sipahi Telegram game powered by grammY",
+  "type": "module",
+  "main": "src/bot.js",
+  "scripts": {
+    "start": "node src/bot.js",
+    "dev": "nodemon src/bot.js"
+  },
+  "keywords": [
+    "telegram",
+    "grammy",
+    "game"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "grammy": "^1.38.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
